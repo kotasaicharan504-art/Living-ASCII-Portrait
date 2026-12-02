@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Living ASCII Portrait</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="background-glow"></div>
+
+  <main class="container">
+    <nav class="navbar">
+      <div class="logo">✦ LIVING PORTRAIT</div>
+      <span class="nav-tag">DIGITAL ART EXPERIENCE</span>
+    </nav>
+
+    <section class="hero">
+      <p class="eyebrow">A NEW WAY TO EXPERIENCE MEMORIES</p>
+
+      <h1>
+        Your Memories,<br>
+        <span>Written in Pixels.</span>
+      </h1>
+
+      <p class="description">
+        Transform your favourite photograph into a living
+        ASCII masterpiece with cinematic animations.
+      </p>
+
+      <div class="upload-card">
+        <div class="upload-icon">✧</div>
+        <h2>Bring Your Portrait to Life</h2>
+        <p>Choose a photograph to begin your experience.</p>
+
+        <label for="photoInput" class="upload-button">
+          + Upload Your Photo
+        </label>
+
+        <input
+          type="file"
+          id="photoInput"
+          accept="image/png,image/jpeg"
+          hidden
+        >
+
+        <p class="file-info">PNG or JPG · Maximum 10 MB</p>
+
+        <div id="previewContainer" class="preview-container">
+          <img id="photoPreview" alt="Your uploaded portrait">
+          <p id="fileName"></p>
+        </div>
+       <div class="ascii-section">
+  <h2>Your ASCII Portrait</h2>
+  <p>Your photograph is transforming into digital art.</p>
+
+  <div class="canvas-wrapper">
+    <canvas id="asciiCanvas"></canvas>
+
+<div class="action-buttons">
+    <button id="downloadButton">⬇ Download Portrait</button>
+    <button id="shareButton">↗ Share Portrait</button>
+    <button id="resetButton">↻ Create New Portrait</button>
+</div>
+
+  </div>
+</div>
+        <button id="startButton" disabled>
+          Start Experience →
+        </button>
+
+        <p id="statusMessage" class="status"></p>
+      </div>
+    </section>
+
+    <footer>
+      CREATED WITH CODE & CREATIVITY ✦
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
